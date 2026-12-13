@@ -42,7 +42,7 @@ def configured() -> bool:
 def warehouse_http_path() -> str:
     if HTTP_PATH:
         return HTTP_PATH
-    details = workspace().warehouses.get(warehouse_id=WAREHOUSE_ID)
+    details = workspace().warehouses.get(id=WAREHOUSE_ID)
     path = getattr(getattr(details, "odbc_params", None), "path", None)
     if not path:
         raise HTTPException(503, "Could not resolve the SQL warehouse HTTP Path. Set DATABRICKS_HTTP_PATH in app settings.")
