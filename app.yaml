@@ -1,0 +1,18 @@
+command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+env:
+  - name: AUTOCLEAN_CATALOG
+    value: "main"
+  - name: AUTOCLEAN_SCHEMA
+    value: "autoclean"
+  - name: AUTOCLEAN_VOLUME_PATH
+    valueFrom: uploads-volume
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: DATABRICKS_JOB_ID
+    valueFrom: processing-job
+  - name: AUTOCLEAN_MAX_UPLOAD_MB
+    value: "50"
+
+health_check:
+  path: "/api/health"
+  timeout_seconds: 60

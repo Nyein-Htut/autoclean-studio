@@ -1,0 +1,7 @@
+issue_type,location,expected_detection,expected_action,safety_note
+MISSING_VALUES,transaction_id=TXN-1011 / amount,yes,review,Missing financial amounts must not be imputed
+IQR_OUTLIERS,transaction_id=TXN-1012 / amount,yes,flag_for_review,Large value is statistically extreme not necessarily invalid
+WHITESPACE_VARIANTS,transaction_id=TXN-1013 / transaction_type,yes,trim_whitespace_only_after_approval,Whitespace normalization requires approval
+EXACT_DUPLICATES,transaction_id=TXN-1015,yes,remove_only_after_approval,All original fields match exactly
+NEGATIVE_FINANCIAL_VALUES,transaction_id=TXN-1014 / amount,yes,flag_for_review,May represent reversal or correction; never delete automatically
+IQR_OUTLIERS,transaction_id=TXN-1008 / amount,yes,flag_for_review,61000 is also outside the Tukey fences (Q3+1.5*IQR) but is plausibly legitimate - a teaching example that outlier != error

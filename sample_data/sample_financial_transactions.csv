@@ -1,0 +1,22 @@
+transaction_id,customer_id,transaction_date,transaction_type,amount,currency,channel,status
+TXN-1001,C-001,2026-01-01,Send_Money,12500,MMK,Mobile,Success
+TXN-1002,C-002,2026-01-01,Receive_Money,42000,MMK,Agent,Success
+TXN-1003,C-003,2026-01-02,BillCollect,8500,MMK,Mobile,Success
+TXN-1004,C-004,2026-01-02,Online_Bill_Collect,12000,MMK,Web,Success
+TXN-1005,C-005,2026-01-03,Telncashin,15000,MMK,Agent,Success
+TXN-1006,C-006,2026-01-03,Telncashout,7000,MMK,Agent,Success
+TXN-1007,C-007,2026-01-04,Send_Money,9500,MMK,Mobile,Pending
+TXN-1008,C-008,2026-01-04,Receive_Money,61000,MMK,Agent,Success
+TXN-1009,C-009,2026-01-05,Send_Money,18000,MMK,Mobile,Success
+TXN-1010,C-010,2026-01-05,BillCollect,23000,MMK,Web,Success
+TXN-1011,C-011,2026-01-06,Send_Money, ,MMK,Mobile,Success
+TXN-1012,C-012,2026-01-06,Receive_Money,5000000,MMK,Agent,Success
+TXN-1013,C-013,2026-01-07, Send_Money ,22000,MMK,Mobile,Success
+TXN-1014,C-014,2026-01-07,Send_Money,-2500,MMK,Mobile,Reversal
+TXN-1015,C-015,2026-01-08,BillCollect,14500,MMK,Web,Success
+TXN-1015,C-015,2026-01-08,BillCollect,14500,MMK,Web,Success
+TXN-1016,C-016,2026-01-08,Receive_Money,36000,MMK,Agent,Success
+TXN-1017,C-017,2026-01-09,Send_Money,9000,MMK,Mobile,Success
+TXN-1018,C-018,2026-01-09,Telncashin,11000,MMK,Agent,Success
+TXN-1019,C-019,2026-01-10,Online_Bill_Collect,17500,MMK,Web,Success
+TXN-1020,C-020,2026-01-10,Send_Money,25000,MMK,Mobile,Success
