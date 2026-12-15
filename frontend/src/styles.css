@@ -8,3 +8,247 @@
 .downloadlink{display:inline-flex;align-items:center;gap:6px;color:#aab8ff;font-size:9px;text-decoration:none;border:1px solid #34445e;border-radius:6px;padding:7px 9px}.downloadlink:hover{background:#1b2a41}
 
 .syscheck{margin-top:18px}.checklist{display:grid;gap:8px;padding:4px 2px}.checkrow{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:10px;border:1px solid #1d2a3d;background:#0b1422}.checkrow small{display:block;color:#8e9bb0;margin-top:3px;word-break:break-word}.checkrow em{display:block;font-style:normal;color:#f0b35a;margin-top:5px;font-size:13px}.checkmark{font:700 10px Manrope,sans-serif;letter-spacing:1px;padding:4px 7px;border-radius:6px;flex:none}.checkrow.pass .checkmark{background:#12372b;color:#4cd7a0}.checkrow.fail .checkmark{background:#3d1a1f;color:#ff7b86}.checkrow.fail{border-color:#5a2a31}
+/* =========================================
+   CLEANING PLAN
+========================================= */
+
+.planintro {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 19px;
+  margin-bottom: 16px;
+  border: 1px solid #303d62;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #182644, #111d30);
+}
+
+.planintroicon {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: #b4baff;
+  background: #293967;
+}
+
+.planintro h3 {
+  margin: 0;
+  font: 700 13px Manrope, sans-serif;
+  color: #eef1ff;
+}
+
+.planintro p {
+  margin: 5px 0 0;
+  max-width: 650px;
+  color: #8999b5;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.planintro > .status {
+  margin-left: auto;
+}
+
+.planmetrics {
+  margin-bottom: 16px;
+}
+
+.planlist {
+  display: grid;
+  gap: 10px;
+}
+
+.planitem {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px;
+  border: 1px solid #273750;
+  border-radius: 9px;
+  background: #0d1828;
+}
+
+.planitemicon {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #79d9b0;
+  background: #17352f;
+}
+
+.planitembody {
+  flex: 1;
+  min-width: 0;
+}
+
+.planitemtitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.planitemtitle > b {
+  font: 700 11px Manrope, sans-serif;
+  color: #e5ebf7;
+}
+
+.planitembody > p {
+  margin: 7px 0;
+  color: #8998ae;
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.planmetadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+}
+
+.planmetadata span {
+  color: #7789a2;
+  font-size: 9px;
+}
+
+.planmetadata b {
+  color: #c4d0e4;
+  font-weight: 700;
+}
+
+.planrecommendation {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 11px;
+  color: #a9b6ff;
+  font-size: 9px;
+}
+
+.planitemaction {
+  flex: 0 0 auto;
+  padding-top: 3px;
+}
+
+.approvedlabel,
+.pendinglabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.approvedlabel {
+  color: #6bd7ad;
+}
+
+.pendinglabel {
+  color: #d5ae72;
+}
+
+.planfooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 0 0;
+  margin-top: 16px;
+  border-top: 1px solid #26364c;
+}
+
+.planfooter > div {
+  min-width: 0;
+}
+
+.planfooter b,
+.planfooter small {
+  display: block;
+}
+
+.planfooter b {
+  color: #e3eaf6;
+  font-size: 10px;
+}
+
+.planfooter small {
+  max-width: 600px;
+  margin-top: 5px;
+  color: #8392a8;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.reviewnotice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border: 1px solid #39415b;
+  border-radius: 8px;
+  background: #171f32;
+  color: #aab8ff;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.reviewnotice svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.reviewexplanation {
+  padding: 10px;
+  margin: 10px 0 12px;
+  border-radius: 6px;
+  background: #0c1726;
+  color: #9aa9c0;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVE CLEANING PLAN
+========================================= */
+
+@media (max-width: 720px) {
+  .planintro {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .planintro > .status {
+    margin-left: 57px;
+  }
+
+  .planitem {
+    flex-wrap: wrap;
+  }
+
+  .planitemaction {
+    width: 100%;
+    padding-left: 47px;
+  }
+
+  .planfooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .planfooter .btn {
+    justify-content: center;
+  }
+
+  .planmetadata {
+    gap: 7px 12px;
+  }
+}
